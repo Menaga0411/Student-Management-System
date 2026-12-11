@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form id="studentForm">
+
+        <label>Student Name:</label>
+        <input type="text" id="studentName"
+        placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label>Register Number:</label>
+        <input type="text" id="registerNumber"
+        placeholder="Enter register number" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email"
+        placeholder="Enter your email" required>
+
+        <br><br>
+
+        <label>Department:</label>
+        <input type="text" id="department"
+        placeholder="Enter department" required>
+
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender"
+        value="Male" required> Male
+
+        <input type="radio" name="gender"
+        value="Female"> Female
+
+        <br><br>
+
+        <label>Course:</label>
+
+        <select id="course" required>
+            <option value="">Select Course</option>
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+<p id="message"></p>
+
+<h2>Registered Students</h2>
+<p id="studentCount">Total Students:0</p>
+<input type="text" id="searchInput" placeholder="Search by Register Number">
+
+<button onclick="searchStudent()">Search</button>
+<button onclick="clearSearch()">ClearSearch</button>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Register Number</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Gender</th>
+            <th>Course</th>
+            </th>Action</th>
+            </th>Edit</th>
+        </tr>
+    </thead>
+
+    <tbody id="studentTable">
+    </tbody>
+</table>
+   
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
